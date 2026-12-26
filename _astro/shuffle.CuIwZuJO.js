@@ -1,0 +1,1 @@
+function e(e,t){let n=0x811c9dc5;for(let e of t)n=Math.imul(n^e.charCodeAt(0),16777619)>>>0;let r=Array.from({length:e},(e,t)=>t);for(let t=e-1;t>0;t--){n=Math.imul(n^n>>>15,0x85ebca77)>>>0;let e=n%(t+1);[r[t],r[e]]=[r[e],r[t]]}return r}export{e as t};
