@@ -1,0 +1,1 @@
+import{t}from"./quests.hUVR70Ly.js";import{c as e,i,l as n}from"./missions.CmWNUfb-.js";import{r}from"./progress.Crkxh-R9.js";function a(){let{done:a}=r(),o=i();document.querySelectorAll(`[data-quest]`).forEach(i=>{let r=t.find(t=>t.id===i.dataset.quest);i.dataset.status=e(r,a,o),i.querySelector(`.status`).textContent=n(r,a,o)})}export{a as t};

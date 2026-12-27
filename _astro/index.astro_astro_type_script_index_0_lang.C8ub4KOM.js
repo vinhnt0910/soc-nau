@@ -1,0 +1,1 @@
+import{t}from"./questMap.Cq33aJRw.js";import{i,s as n,t as r}from"./missions.CmWNUfb-.js";var e=document.getElementById(`skip-locks`),a=()=>{e.checked=i().skipLocks,t()};e.addEventListener(`change`,()=>n(e.checked)),addEventListener(r,a),addEventListener(`pageshow`,a),a();

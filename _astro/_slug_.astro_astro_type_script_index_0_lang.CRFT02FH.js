@@ -1,0 +1,1 @@
+import{t as e}from"./pager.ynykzHZ2.js";e();

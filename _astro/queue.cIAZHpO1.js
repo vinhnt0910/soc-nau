@@ -1,0 +1,1 @@
+function e(e=0){return{t:0,waiting:e,history:[e]}}function t(e,t=!0){return t?e.reduce((e,t)=>e+(t.alive?t.power:0),0):0}function n(e,t,n){let r=Math.max(0,e.waiting+t-n);return{t:e.t+1,waiting:r,history:[...e.history,r]}}function r(e,t){return t===0?null:e/t}export{r as i,e as n,n as r,t};
