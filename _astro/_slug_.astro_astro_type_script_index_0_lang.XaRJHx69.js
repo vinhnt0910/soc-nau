@@ -1,0 +1,1 @@
+import{t}from"./pager.lhnwjIMc.js";import{i as e,u as n}from"./missions.CmWNUfb-.js";t({read:t=>e().items[t]?.screen,write:(t,e,r)=>n(t,t=>{t.screen=e,r&&(t.ended=!0)})});

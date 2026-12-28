@@ -1,0 +1,1 @@
+import{t as e}from"./pager.lhnwjIMc.js";e();
